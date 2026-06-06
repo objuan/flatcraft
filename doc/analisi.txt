@@ -1,0 +1,10 @@
+in python progetta un sistema in questo modo : 
+- obiettivo : fare minecraft in visual isometrica fissa includendo le varie features del gioco
+- trovare un sistema per visualizzare i blocchi e per selezionarli
+- movimento con tastiera e puntamento con mouse
+- possibile scavare e aggiungere blocchi 
+- generatore random di mondo
+- utilizzare python e opengl per la visualizzazione 
+- i dati del mondo devono essere permanenti (su disco) anche quando si fanno cambiamenti
+ 
+ 
